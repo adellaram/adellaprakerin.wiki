@@ -21,7 +21,7 @@
 
 ![https://1.bp.blogspot.com/-kYbaEVSCxgw/X_CF3MLwF2I/AAAAAAAAAZo/a5JRnymc-dIxqktONQZVVnc5saHIvE1JgCLcBGAsYHQ/s320/Screenshot_5%2B%25281%2529.jpg](https://1.bp.blogspot.com/-kYbaEVSCxgw/X_CF3MLwF2I/AAAAAAAAAZo/a5JRnymc-dIxqktONQZVVnc5saHIvE1JgCLcBGAsYHQ/s320/Screenshot_5%2B%25281%2529.jpg)
 
-6. kemudian kita restart dhcp nya dengan perintah /etc/init.d/networking restart
+6. kemudian kita restart dhcp nya dengan perintah **/etc/init.d/networking restart**
 
 ![https://1.bp.blogspot.com/-eD4KRMuRToM/X_CF2RQg4EI/AAAAAAAAAZc/HVpQS4LF3OQfi0O86n-qtqWkVosZe1t3QCLcBGAsYHQ/s320/Screenshot_4.jpg](https://1.bp.blogspot.com/-eD4KRMuRToM/X_CF2RQg4EI/AAAAAAAAAZc/HVpQS4LF3OQfi0O86n-qtqWkVosZe1t3QCLcBGAsYHQ/s320/Screenshot_4.jpg)
 
